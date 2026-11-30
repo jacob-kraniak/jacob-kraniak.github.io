@@ -4,7 +4,7 @@ description: "Two weeks of lab notes: the SIEM manager finally moved off 4.8.2, 
 pubDate: 2026-11-29
 project: datacenter-build
 tags: [wazuh, proxmox, omada, build-log]
-draft: true
+draft: false
 ---
 <!-- draft: review before publish -->
 
