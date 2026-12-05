@@ -40,6 +40,7 @@ items:
 
   - title: EV101 Session - Farmingdale EV Symposium
     href: https://youtu.be/Lcq2Yuh7WLM
+    date: "2025-06-06"
     type: Video
     source: YouTube
     publisher: Drive Electric Long Island
@@ -49,6 +50,7 @@ items:
 
   - title: Creator of Long Island EVs talks about electric vehicles on Long Island
     href: https://youtu.be/mG3budkv6Kc
+    date: "2022-05-16"
     type: Video
     source: YouTube
     publisher: YouTube
@@ -58,6 +60,7 @@ items:
 
   - title: Farmingdale State College EV Symposium — EV 101 breakout sessions
     href: https://www.farmingdale.edu/resc/ev_symposium_2023_speakers_page.shtml
+    date: "2023-10-10"
     type: Speaking
     source: Farmingdale State College
     publisher: Farmingdale State College
@@ -65,4 +68,4 @@ items:
     thumbnail: /li-evs/wordmark.png
     thumbnailAlt: Long Island EVs wordmark
     thumbnailFit: contain
-    note: Listed on the 2023 speakers page
+    note: Listed on the 2023 speakers page (date = page last modified)
