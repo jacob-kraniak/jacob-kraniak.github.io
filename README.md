@@ -75,14 +75,15 @@ Home `featured` entries are `{ kind: initiative, id }` or `{ kind: repo, id }`. 
 Edit `src/data/referrals.yml`. Add an item:
 
 ```yaml
-- name: Example
+- id: example
+  name: Example
   url: https://example.com/ref/code
   category: tools
-  note: "[PLACEHOLDER — one line on why you use it. Edit this.]"
+  note: One line on the referral offer (trial, credit, etc.).
   active: true
 ```
 
-Only `active: true` entries with a `url` show on `/referrals`. Set `active: false` (or leave `url` empty) to keep a link in the file without publishing it. Replace the placeholder note before you treat the line as finished. The page says a signup may earn a credit. There are no sponsorships.
+Only `active: true` entries with a `url` show on `/referrals`. Set `active: false` (or leave `url` empty) to keep a link in the file without publishing it. `id` anchors the jump row. Keep `note` focused on the offer; the page `lede` covers everyday use and the disclosure.
 
 ### Certifications (`src/data/certs.json`)
 

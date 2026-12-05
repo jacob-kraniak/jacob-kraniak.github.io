@@ -121,10 +121,9 @@ The live site splits this into three pieces. Do not put the copy back into a com
 
 ## 9. Referrals
 
-- Plain list at `/referrals`. Copy and the link list live in `src/data/referrals.yml`.
+- Hybrid layout at `/referrals`: page lede (everyday-use framing), monogram jump row, then offer list. Copy and the link list live in `src/data/referrals.yml`.
 - Only `active: true` entries with a URL are rendered. Inactive rows stay in the file.
-- Short disclosure on the page: a signup through a link may earn a credit. No sponsorships.
-- Notes are one line each. Placeholders stay until Jacob writes why he uses the product.
+- Each item needs an `id` for jump anchors. Notes describe the referral offer only; placeholders stay until the offer copy is ready.
 
 ---
 
