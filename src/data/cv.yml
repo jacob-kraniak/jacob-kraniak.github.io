@@ -1,5 +1,5 @@
 # CV — brief who / what / skills sell, then structured experience & education.
-# Facts only: home.yml, LinkedIn-filled roles/dates, certs.json, public stack.
+# Facts only: Jacob’s framing + LinkedIn roles/dates + public site links.
 # PDF under public/ is a static LinkedIn profile export (not a live LinkedIn feed).
 
 documentTitle: "cv · Jacob Kraniak"
@@ -12,20 +12,22 @@ lede: >-
 whoHeading: who I am
 who:
   - >-
-    Cybersecurity practitioner focused on security architecture, threat management,
-    GRC, and hands-on lab work.
+    Senior Security Engineer in Cyber Threat Management — threat hunting, vulnerability
+    management, SOAR workflow design, and XDR/SIEM platform engineering, with project
+    management lead work in the mix.
   - >-
-    Building and documenting a segmented home lab, tracking a cert path in public,
-    and running small-business security assessments.
+    Outside the day job: light GitHub/dev work, agentic AI workflows, personal network
+    and infrastructure management (Datacenter Build), and following security research
+    and industry trends.
 
 whatHeading: what I do
 what:
   - >-
-    Senior Security Engineer, Cyber Threat Management at Kintetsu Global I.T., Inc.
+    Day job: Senior Security Engineer, Cyber Threat Management at Kintetsu Global I.T., Inc.
     (Dec 2025 – present).
   - >-
-    Home-lab / Datacenter Build: segmented network and self-hosted security tooling,
-    documented in public build notes.
+    Personal infrastructure: Datacenter Build — segmented home lab and self-hosted security
+    tooling, documented in public build notes.
   - >-
     Cert path in public via Credly badges and the cybersecurity-certification-tracker
     (next: CompTIA Security+ → CompTIA CySA+).
@@ -37,25 +39,22 @@ what:
 
 skillsHeading: skills
 skillsIntro: >-
-  Market sell grounded in public work and credentials — not a keyword dump.
-skills:
-  - title: Threat & security engineering
-    body: >-
-      Current Cyber Threat Management role; active ISC2 Certified in Cybersecurity (CC);
-      CompTIA Server+ held. Interests called out on the site: threat intel and security
-      architecture.
-  - title: Lab ops & infrastructure
-    body: >-
-      Segmented home lab with Proxmox, Wazuh, NetBox, Omada SDN, Portainer, and Pi-hole —
-      built and written up as the Datacenter Build initiative.
-  - title: Automation & pipelines
-    body: >-
-      Python, PowerShell, Bash, TypeScript/JavaScript, Postman, and GitHub Actions for
-      workflow automation and API/data pipeline work.
-  - title: GRC & assessments
-    body: >-
-      Positioning includes GRC plus small-business security assessments; cert roadmap
-      continues toward Security+ and CySA+.
+  Market sell split between the day job and public side work — not a keyword dump.
+dayJobHeading: day job
+dayJob:
+  - Threat hunting
+  - Vulnerability management
+  - SOAR workflow design
+  - XDR/SIEM platform engineering
+  - Project management lead
+outsideHeading: outside of work
+outside:
+  - label: GitHub / light dev skills
+  - label: Agentic AI workflows
+  - label: Personal network / infrastructure management
+    note: Datacenter Build
+    href: /datacenter-build
+  - label: Security research / latest trends
 
 experienceHeading: experience
 experience:

@@ -279,9 +279,10 @@ export interface CvLineItem {
   dates: string;
 }
 
-export interface CvSkill {
-  title: string;
-  body: string;
+export interface CvOutsideSkill {
+  label: string;
+  note?: string;
+  href?: string;
 }
 
 export interface CvPage {
@@ -295,7 +296,10 @@ export interface CvPage {
   what: string[];
   skillsHeading: string;
   skillsIntro: string;
-  skills: CvSkill[];
+  dayJobHeading: string;
+  dayJob: string[];
+  outsideHeading: string;
+  outside: CvOutsideSkill[];
   experienceHeading: string;
   experience: CvLineItem[];
   educationHeading: string;

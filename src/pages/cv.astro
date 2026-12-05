@@ -33,16 +33,43 @@ const page = pageData as unknown as CvPage;
 
   <section class="pb-8 max-w-2xl">
     <div class="h-sec">{page.skillsHeading}</div>
-    <p class="text-sm mute mb-3">{page.skillsIntro}</p>
-    <div class="space-y-3">
-      {
-        page.skills.map((skill) => (
-          <article class="rounded-box border line bg-base-200 p-4">
-            <h2 class="font-mono text-sm font-semibold">{skill.title}</h2>
-            <p class="text-sm mute mt-1 leading-snug">{skill.body}</p>
-          </article>
-        ))
-      }
+    <p class="text-sm mute mb-4">{page.skillsIntro}</p>
+
+    <div class="rounded-box border line bg-base-200 p-4 mb-3">
+      <h2 class="font-mono text-sm font-semibold mb-2">{page.dayJobHeading}</h2>
+      <ul class="font-mono text-sm space-y-1">
+        {
+          page.dayJob.map((item) => (
+            <li>
+              <span class="text-primary">›</span> {item}
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <div class="rounded-box border line bg-base-200 p-4">
+      <h2 class="font-mono text-sm font-semibold mb-2">{page.outsideHeading}</h2>
+      <ul class="font-mono text-sm space-y-1">
+        {
+          page.outside.map((item) => (
+            <li>
+              <span class="text-primary">›</span> {item.label}
+              {item.note && item.href && (
+                <>
+                  {" "}
+                  (
+                  <a class="link link-secondary" href={item.href}>
+                    {item.note}
+                  </a>
+                  )
+                </>
+              )}
+              {item.note && !item.href && <span class="mute"> ({item.note})</span>}
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
