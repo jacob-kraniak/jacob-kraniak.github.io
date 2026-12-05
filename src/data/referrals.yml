@@ -23,12 +23,13 @@ items:
       paid plan and we each get $20 in Proton credit.
     active: true
   - id: grok
-    name: Grok
+    name: Grok Bot Subscription
     url: https://grok.com/refer/bot?code=WG3XSF8HCXKD
     category: tools
     icon: /referrals/grok.png
     note: >-
-      New users get 2 weeks of Grok Premium free (card required to start the trial).
+      Gift Grok Bot to a friend: their first 2 weeks are on us. After their first
+      payment, I earn a free usage reset 7 days later.
     active: true
   - id: tesla-fsd
     name: Tesla FSD
