@@ -93,18 +93,71 @@ body.lievs-body {
 }
 
 .lievs-nav__back {
-  font-size: 0.82rem;
-  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2rem;
+  padding: 0.2rem 0.45rem 0.2rem 0.3rem;
+  border-radius: 999px;
   color: var(--lievs-muted);
   text-decoration: none;
-  letter-spacing: 0.01em;
   white-space: nowrap;
-  transition: color 160ms ease;
+  border: 1px solid transparent;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    padding 180ms ease;
+}
+
+.lievs-nav__back-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lievs-mint) 28%, var(--lievs-foam));
+  color: var(--lievs-accent-deep);
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.lievs-nav__back-hint {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: max-width 220ms ease, opacity 180ms ease, margin 180ms ease;
 }
 
 .lievs-nav__back:hover,
 .lievs-nav__back:focus-visible {
   color: var(--lievs-accent-deep);
+  background: rgba(255, 255, 255, 0.65);
+  border-color: color-mix(in srgb, var(--lievs-line) 80%, transparent);
+}
+
+.lievs-nav__back:hover .lievs-nav__back-glyph,
+.lievs-nav__back:focus-visible .lievs-nav__back-glyph {
+  transform: translateX(-2px);
+  background: color-mix(in srgb, var(--lievs-mint) 48%, var(--lievs-foam));
+}
+
+.lievs-nav__back:hover .lievs-nav__back-hint,
+.lievs-nav__back:focus-visible .lievs-nav__back-hint {
+  max-width: 6rem;
+  opacity: 1;
+  margin-right: 0.2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lievs-nav__back,
+  .lievs-nav__back-glyph,
+  .lievs-nav__back-hint {
+    transition: none;
+  }
 }
 
 .lievs-nav__brand {

@@ -92,17 +92,17 @@ The live site splits this into three pieces. Do not put the copy back into a com
 
 ## 5. Long Island EVs (microsite under `/li-evs/`)
 
-Nested Astro microsite with its own layout/theme (Approach B: `<< Back to portfolio` in the LI-EVs navbar; no portfolio drawer).
+Nested Astro microsite with its own layout/theme (Approach B: icon back-to-portfolio control in the LI-EVs navbar; no portfolio drawer). Portfolio sidebar label: `Long Island EVs`.
 
 | Route | Content |
 | --- | --- |
-| `/li-evs/` | Landing — brand, headline, lede, CTAs |
-| `/li-evs/about/` | Mission + Drive Electric Long Island alignment |
+| `/li-evs/` | Landing — brand mark, headline, lede, CTAs |
+| `/li-evs/about/` | Focus, mission; DELI as separate nonprofit Jacob volunteers with |
 | `/li-evs/connect/` | Socials (X, Instagram, YouTube, Linktree) |
-| `/li-evs/news/` | Written press |
-| `/li-evs/media/` | Speaking / audio / video appearances |
+| `/li-evs/appearances/` | Public appearances + clearly labeled external press coverage |
+| `/li-evs/news/`, `/li-evs/media/` | Redirects to Appearances |
 
-Copy lives in `src/data/li-evs/*.yml`. GitHub source credit is in the microsite footer.
+Copy lives in `src/data/li-evs/*.yml`. GitHub source credit is in the microsite footer. DELI is not Long Island EVs.
 
 ## 6. Research & Bug Bounty
 

@@ -1,8 +1,11 @@
-# Appearances — speaking, audio, video. Kind is speaking | audio | video.
+# Public appearances first. External press is labeled coverage — not LI-EVs authorship.
+# Social posts live on Connect / the accounts themselves.
 
-documentTitle: "Media · Long Island EVs"
-heading: Media
-lede: Talks, sessions, and interviews from Long Island EVs and Drive Electric Long Island.
+documentTitle: "Appearances · Long Island EVs"
+heading: Appearances
+lede: >-
+  Speaking, interviews, podcasts, and video from Long Island EVs work and related
+  community events.
 items:
   - kind: speaking
     title: Farmingdale State College EV Symposium — EV 101 breakout sessions
@@ -21,3 +24,14 @@ items:
     title: Creator of Long Island EVs talks about electric vehicles on Long Island
     href: https://youtu.be/mG3budkv6Kc
     credit: YouTube
+coverageHeading: Press coverage
+coverageLede: >-
+  Mentions in outside outlets. These are not Long Island EVs articles — credit
+  belongs to the publishers below.
+coverage:
+  - outlet: Newsday
+    title: "Driverless cars, mandatory alcohol detectors: Can technology save Long Island from its dangerous roads?"
+    href: https://www.newsday.com/long-island/transportation/dangerous-roads-technology-solutions-j4zldvw9
+  - outlet: Long Island Advocate
+    title: Electric vehicles make their mark on Long Island
+    href: https://longislandadvocate.com/electric-vehicles-make-their-mark-on-long-island/

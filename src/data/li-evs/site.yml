@@ -11,7 +11,8 @@ wordmark: /li-evs/wordmark.png
 heroImage: /li-evs/x-banner-model3.jpg
 heroImageAlt: Jacob with a Tesla Model 3 showing a LongIslandEVs window decal
 ogImage: /li-evs/x-banner-cybertruck.jpg
-backLabel: "<< Back to portfolio"
+# Accessible name for the icon-only back control (no literal << in the UI).
+backLabel: Back to portfolio
 backHref: /
 nav:
   - id: about
@@ -20,12 +21,9 @@ nav:
   - id: connect
     href: /li-evs/connect/
     label: Connect
-  - id: news
-    href: /li-evs/news/
-    label: In the news
-  - id: media
-    href: /li-evs/media/
-    label: Media
+  - id: appearances
+    href: /li-evs/appearances/
+    label: Appearances
 footer:
   credit: Long Island EVs
   sourceLabel: Source

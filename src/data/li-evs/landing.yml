@@ -4,12 +4,12 @@
 documentTitle: "Long Island EVs"
 headline: Community EV education for Long Island and Metro New York
 lede: >-
-  Charging, incentives, ownership notes, and local events — closely aligned with
-  Drive Electric Long Island.
+  Educating local neighborhoods on going electric, tracking new charging builds
+  around the island, and volunteering with community outreach partners.
 ctas:
   - label: Connect
     href: /li-evs/connect/
     primary: true
-  - label: In the news
-    href: /li-evs/news/
+  - label: Appearances
+    href: /li-evs/appearances/
     primary: false

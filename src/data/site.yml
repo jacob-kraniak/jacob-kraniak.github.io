@@ -41,7 +41,7 @@ nav:
     label: certs
   - id: li-evs
     href: /li-evs/
-    label: li-evs
+    label: Long Island EVs
   - id: research
     href: /research
     label: research

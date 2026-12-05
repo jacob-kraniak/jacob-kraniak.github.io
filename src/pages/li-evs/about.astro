@@ -16,6 +16,9 @@ const deliNote = parseRich(page.deli.note);
     <h1 class="lievs-h1">{page.heading}</h1>
     <p class="lievs-lede">{page.lede}</p>
 
+    <h2 class="lievs-h2">{page.focusHeading}</h2>
+    <p class="lievs-lede" style="margin-bottom: 1.75rem;">{page.focus}</p>
+
     <h2 class="lievs-h2">{page.missionHeading}</h2>
     <ul class="lievs-list">
       {
@@ -26,11 +29,7 @@ const deliNote = parseRich(page.deli.note);
     </ul>
 
     <h2 class="lievs-h2" style="margin-top: 2rem;">{page.deliHeading}</h2>
-    <p>
-      Coalition site:{" "}
-      <a class="lievs-link" href={page.deli.href} target="_blank" rel="noopener">{page.deli.label}</a>
-    </p>
-    <p class="lievs-mute">
+    <p class="lievs-mute" style="margin-bottom: 0.75rem;">
       {
         deliNote.map((segment) =>
           segment.type === "link" ? (
@@ -44,6 +43,10 @@ const deliNote = parseRich(page.deli.note);
           )
         )
       }
+    </p>
+    <p>
+      Organization site:{" "}
+      <a class="lievs-link" href={page.deli.href} target="_blank" rel="noopener">{page.deli.label}</a>
     </p>
   </section>
 </LiEvsLayout>

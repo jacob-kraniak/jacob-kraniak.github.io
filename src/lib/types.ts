@@ -247,6 +247,8 @@ export interface LiEvsAbout {
   documentTitle: string;
   heading: string;
   lede: string;
+  focusHeading: string;
+  focus: string;
   missionHeading: string;
   mission: string[];
   deliHeading: string;
@@ -271,13 +273,6 @@ export interface LiEvsPressItem {
   date?: string;
 }
 
-export interface LiEvsPress {
-  documentTitle: string;
-  heading: string;
-  lede: string;
-  items: LiEvsPressItem[];
-}
-
 export interface LiEvsMediaItem {
   kind: "speaking" | "audio" | "video";
   title: string;
@@ -291,6 +286,9 @@ export interface LiEvsMedia {
   heading: string;
   lede: string;
   items: LiEvsMediaItem[];
+  coverageHeading: string;
+  coverageLede: string;
+  coverage: LiEvsPressItem[];
 }
 
 export interface ResearchHandle {
