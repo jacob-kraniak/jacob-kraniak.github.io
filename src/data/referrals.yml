@@ -20,7 +20,7 @@ items:
     note: "[PLACEHOLDER — why you use it. Edit this.]"
     active: true
   - name: Tesla FSD
-    url: null
+    url: https://www.tesla.com/referral/jacob18581
     category: auto
     note: "[PLACEHOLDER — edit this only if you resubscribe.]"
-    active: false
+    active: true
