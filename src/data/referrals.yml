@@ -39,3 +39,12 @@ items:
       Eligible Tesla owners get a 1-month FSD (Supervised) trial. Subscribe during
       the trial and I get a free month too.
     active: true
+  - id: hihello
+    name: HiHello
+    url: https://hihello.com/ref?via=np1jmy
+    category: networking
+    icon: /referrals/hihello.png
+    note: >-
+      Digital business cards and email signatures. New signups get a 14-day free
+      trial, then $10–$50 off the first annual Professional or Business plan.
+    active: true
