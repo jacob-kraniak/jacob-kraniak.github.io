@@ -1,26 +1,116 @@
-# CV. Sourced from Jacob’s LinkedIn profile export (Profile.pdf) +
-# linkedin.com/in/jacob-kraniak. Titles, employers, and dates only —
-# no invented employers/dates, no private details, no internal work specifics.
-# Resume PDF stays a placeholder until a real file exists under public/.
+# CV — brief who / what / skills sell, then structured experience & education.
+# Facts only: Jacob’s framing + LinkedIn roles/dates + public site links.
+# PDF under public/ is a static LinkedIn profile export (not a live LinkedIn feed).
 
 documentTitle: "cv · Jacob Kraniak"
 prompt: "$ cat cv.md"
 heading: CV
-blocks:
-  - "experience"
-  - "Senior Security Engineer, Cyber Threat Management · Kintetsu Global I.T., Inc. · Dec 2025 – present"
-  - "Systems Engineer, Security · Kintetsu World Express · Sep 2020 – Dec 2025"
-  - "Support Analyst · Kintetsu World Express · May 2019 – Sep 2020"
-  - "Director of Technology · Fair Internet Coalition · Nov 2020 – Aug 2024"
-  - "Freelance blogger · Long Island EVs · Sep 2020 – present"
-  - "Lead Technician · JK Tech Services · 2014 – 2022"
-  - "Service Support Technician I · Marcum LLP · Dec 2017 – Apr 2019"
-  - "L2 Deskside Support Team Lead · CompuCom Systems Inc. · Nov 2015 – Dec 2017"
-  - "Deskside Support Technician · Insight Global · May 2015 – Nov 2015"
-  - "Level 1 Technician · Techworks Consulting, Inc. · Sep 2014 – Apr 2015"
-  - "education"
-  - "B.S. Computer Security Technology · Farmingdale State College · Sep 2019 – Jan 2026"
-  - "Cisco Networking Academy · Suffolk County Community College · 2017"
-  - "Computer Technician Networking Specialist · Hunter Business School · 2013 – 2014"
-  - "A.A. Visual Arts · Suffolk County Community College · Sep 2009 – Sep 2012"
-  - "[PLACEHOLDER — downloadable resume PDF]"
+lede: >-
+  A short CV — who I am, what I do, and how I sell the skills — not a full resume dump.
+  Timeline details sit below for context.
+
+whoHeading: who I am
+who:
+  - >-
+    Senior Security Engineer in Cyber Threat Management — threat hunting, vulnerability
+    management, SOAR workflow design, and XDR/SIEM platform engineering, with project
+    management lead work in the mix.
+  - >-
+    Outside the day job: light GitHub/dev work, agentic AI workflows, personal network
+    and infrastructure management (Datacenter Build), and following security research
+    and industry trends.
+
+whatHeading: what I do
+what:
+  - >-
+    Day job: Senior Security Engineer, Cyber Threat Management at Kintetsu Global I.T., Inc.
+    (Dec 2025 – present).
+  - >-
+    Personal infrastructure: Datacenter Build — segmented home lab and self-hosted security
+    tooling, documented in public build notes.
+  - >-
+    Cert path in public via Credly badges and the cybersecurity-certification-tracker
+    (next: CompTIA Security+ → CompTIA CySA+).
+  - >-
+    Freelance blogger for Long Island EVs — community EV education for Long Island
+    and Metro New York.
+  - >-
+    Previously Director of Technology at Fair Internet Coalition (Nov 2020 – Aug 2024).
+
+skillsHeading: skills
+skillsIntro: >-
+  Market sell split between the day job and public side work — not a keyword dump.
+dayJobHeading: day job
+dayJob:
+  - Threat hunting
+  - Vulnerability management
+  - SOAR workflow design
+  - XDR/SIEM platform engineering
+  - Project management lead
+outsideHeading: outside of work
+outside:
+  - label: GitHub / light dev skills
+  - label: Agentic AI workflows
+  - label: Personal network / infrastructure management
+    note: Datacenter Build
+    href: /datacenter-build
+  - label: Security research / latest trends
+
+experienceHeading: experience
+experience:
+  - title: Senior Security Engineer, Cyber Threat Management
+    org: Kintetsu Global I.T., Inc.
+    dates: Dec 2025 – present
+  - title: Systems Engineer, Security
+    org: Kintetsu World Express
+    dates: Sep 2020 – Dec 2025
+  - title: Support Analyst
+    org: Kintetsu World Express
+    dates: May 2019 – Sep 2020
+  - title: Director of Technology
+    org: Fair Internet Coalition
+    dates: Nov 2020 – Aug 2024
+  - title: Freelance blogger
+    org: Long Island EVs
+    dates: Sep 2020 – present
+  - title: Lead Technician
+    org: JK Tech Services
+    dates: 2014 – 2022
+  - title: Service Support Technician I
+    org: Marcum LLP
+    dates: Dec 2017 – Apr 2019
+  - title: L2 Deskside Support Team Lead
+    org: CompuCom Systems Inc.
+    dates: Nov 2015 – Dec 2017
+  - title: Deskside Support Technician
+    org: Insight Global
+    dates: May 2015 – Nov 2015
+  - title: Level 1 Technician
+    org: Techworks Consulting, Inc.
+    dates: Sep 2014 – Apr 2015
+
+educationHeading: education
+education:
+  - title: B.S. Computer Security Technology
+    org: Farmingdale State College
+    dates: Sep 2019 – Jan 2026
+  - title: Cisco Networking Academy
+    org: Suffolk County Community College
+    dates: "2017"
+  - title: Computer Technician Networking Specialist
+    org: Hunter Business School
+    dates: 2013 – 2014
+  - title: A.A. Visual Arts
+    org: Suffolk County Community College
+    dates: Sep 2009 – Sep 2012
+
+downloadHeading: download
+downloadLabel: LinkedIn profile PDF (2026-12-05 snapshot)
+downloadHref: /jacob-kraniak-linkedin-profile-2026-12-05.pdf
+downloadNote: >-
+  Static LinkedIn profile export from 2026-12-05 — not a live LinkedIn feed.
+  Profile: linkedin.com/in/jacob-kraniak
+downloadProfileLabel: LinkedIn profile →
+downloadProfileHref: https://linkedin.com/in/jacob-kraniak
+certsLinkLabel: certifications →
+certsHref: /certs
