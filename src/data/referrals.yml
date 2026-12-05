@@ -1,12 +1,13 @@
 # Referral links. Only entries with active: true and a url are rendered.
 # Notes describe the referral offer only. Page-level lede covers why the list exists.
+# icon paths are brand favicons/logos under public/referrals/.
 
 documentTitle: "referrals · Jacob Kraniak"
 prompt: "$ cat referrals.yml"
 heading: Referrals
 lede: >-
-  Tools and products I depend on every day. Jump to an offer below, or skim the
-  list. If you sign up through a link, I may get a credit or reward. No sponsorships.
+  Tools and products I depend on every day. If you sign up through a link, I may
+  get a credit or reward. No sponsorships.
 disclosure: >-
   Referral offers change. Confirm the current deal on the destination page before
   you subscribe.
@@ -16,6 +17,7 @@ items:
     name: Proton
     url: https://pr.tn/ref/HYTT6ZKY
     category: privacy
+    icon: /referrals/proton.png
     note: >-
       New signups get a 2-week Mail Plus trial (no card). Subscribe to an eligible
       paid plan and we each get $20 in Proton credit.
@@ -24,6 +26,7 @@ items:
     name: Grok
     url: https://grok.com/refer/bot?code=WG3XSF8HCXKD
     category: tools
+    icon: /referrals/grok.png
     note: >-
       New users get 2 weeks of Grok Premium free (card required to start the trial).
     active: true
@@ -31,7 +34,17 @@ items:
     name: Tesla FSD
     url: https://www.tesla.com/referral/jacob18581
     category: auto
+    icon: /referrals/tesla.png
     note: >-
       Eligible Tesla owners get a 1-month FSD (Supervised) trial. Subscribe during
       the trial and I get a free month too.
+    active: true
+  - id: hihello
+    name: HiHello
+    url: https://hihello.com/ref?via=np1jmy
+    category: networking
+    icon: /referrals/hihello.png
+    note: >-
+      Digital business cards and email signatures. New signups get a 14-day free
+      trial, then $10–$50 off the first annual Professional or Business plan.
     active: true

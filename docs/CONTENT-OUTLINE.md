@@ -121,9 +121,9 @@ The live site splits this into three pieces. Do not put the copy back into a com
 
 ## 9. Referrals
 
-- Hybrid layout at `/referrals`: page lede (everyday-use framing), monogram jump row, then offer list. Copy and the link list live in `src/data/referrals.yml`.
+- Offer grid at `/referrals`: page lede (everyday-use framing), then a responsive grid of offers with brand icons. Copy and the link list live in `src/data/referrals.yml`; icons live under `public/referrals/`.
 - Only `active: true` entries with a URL are rendered. Inactive rows stay in the file.
-- Each item needs an `id` for jump anchors. Notes describe the referral offer only; placeholders stay until the offer copy is ready.
+- Each item needs an `id` and an `icon` path. Notes describe the referral offer only; placeholders stay until the offer copy is ready.
 
 ---
 

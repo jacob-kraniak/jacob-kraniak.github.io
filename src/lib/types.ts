@@ -136,6 +136,7 @@ export interface Referral {
   name: string;
   url: string | null;
   category: string;
+  icon: string;
   note: string;
   active: boolean;
 }
