@@ -1,5 +1,4 @@
 # Research and bug bounty. Public write-ups only — nothing unpublished or sensitive.
-# Handles stay as placeholders until a public profile URL is confirmed.
 # To publish a finding, add an item under `findings` (title, href, note). An empty list shows the placeholder.
 
 documentTitle: "research · Jacob Kraniak"
@@ -11,9 +10,11 @@ lede: >-
 handlesHeading: handles
 handles:
   - name: Bugcrowd
-    value: "[PLACEHOLDER - confirm public profile]"
-  - name: Intigriti
-    value: "[PLACEHOLDER - confirm public profile]"
+    value: jacob-kraniak
+    href: https://bugcrowd.com/h/jacob-kraniak
+  - name: HackerOne
+    value: jacob-kraniak
+    href: https://hackerone.com/jacob-kraniak
 findingsHeading: selected findings
 findingsPlaceholder: "[PLACEHOLDER — public write-ups only, once cleared for disclosure]"
 findings: []
