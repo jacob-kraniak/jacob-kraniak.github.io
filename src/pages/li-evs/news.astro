@@ -1,0 +1,30 @@
+---
+import LiEvsLayout from "../../layouts/LiEvsLayout.astro";
+import pressData from "../../data/li-evs/press.yml";
+import siteData from "../../data/li-evs/site.yml";
+import type { LiEvsPress, LiEvsSite } from "../../lib/types";
+
+const page = pressData as unknown as LiEvsPress;
+const site = siteData as unknown as LiEvsSite;
+---
+
+<LiEvsLayout title={page.documentTitle} description={site.description} activeId="news">
+  <section class="lievs-section">
+    <p class="lievs-kicker">{site.brand}</p>
+    <h1 class="lievs-h1">{page.heading}</h1>
+    <p class="lievs-lede">{page.lede}</p>
+
+    <ul class="lievs-list">
+      {
+        page.items.map((item) => (
+          <li>
+            <span class="lievs-meta">{item.outlet}</span>
+            <a class="lievs-item-title" href={item.href} target="_blank" rel="noopener">
+              {item.title}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</LiEvsLayout>

@@ -1,0 +1,49 @@
+---
+import siteData from "../../data/li-evs/site.yml";
+import type { LiEvsSite } from "../../lib/types";
+
+interface Props {
+  activeId?: string;
+}
+
+const site = siteData as unknown as LiEvsSite;
+const { activeId } = Astro.props;
+---
+
+<header class="lievs-nav">
+  <div class="lievs-nav__inner">
+    <a class="lievs-nav__back" href={site.backHref}>{site.backLabel}</a>
+    <a class="lievs-nav__brand" href="/li-evs/">{site.brand}</a>
+    <button
+      type="button"
+      class="lievs-nav__toggle"
+      aria-expanded="false"
+      aria-controls="lievs-nav-links"
+      data-lievs-nav-toggle
+    >
+      Menu
+    </button>
+    <ul class="lievs-nav__links" id="lievs-nav-links" data-lievs-nav-links>
+      {
+        site.nav.map((item) => (
+          <li>
+            <a href={item.href} aria-current={activeId === item.id ? "page" : undefined}>
+              {item.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector("[data-lievs-nav-toggle]");
+  const links = document.querySelector("[data-lievs-nav-links]");
+  if (toggle instanceof HTMLButtonElement && links instanceof HTMLElement) {
+    toggle.addEventListener("click", () => {
+      const open = links.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+</script>

@@ -211,20 +211,83 @@ export interface SocialHandle {
   href: string;
 }
 
-export interface LiEvsPage {
+export interface LiEvsNavItem {
+  id: string;
+  href: string;
+  label: string;
+}
+
+export interface LiEvsSite {
+  brand: string;
+  tagline: string;
+  description: string;
+  backLabel: string;
+  backHref: string;
+  nav: LiEvsNavItem[];
+  footer: {
+    credit: string;
+    sourceLabel: string;
+    sourceHref: string;
+    sourceText: string;
+  };
+}
+
+export interface LiEvsLanding {
   documentTitle: string;
-  prompt: string;
+  headline: string;
+  lede: string;
+  ctas: { label: string; href: string; primary: boolean }[];
+  heroNote?: string;
+}
+
+export interface LiEvsAbout {
+  documentTitle: string;
   heading: string;
   lede: string;
   missionHeading: string;
   mission: string[];
-  socialsHeading: string;
+  deliHeading: string;
+  deli: {
+    label: string;
+    href: string;
+    note: string;
+  };
+}
+
+export interface LiEvsSocials {
+  documentTitle: string;
+  heading: string;
+  lede: string;
   socials: SocialHandle[];
-  newsHeading: string;
-  news: string[];
-  sourceLabel: string;
-  sourceHref: string;
-  sourceText: string;
+}
+
+export interface LiEvsPressItem {
+  outlet: string;
+  title: string;
+  href: string;
+  date?: string;
+}
+
+export interface LiEvsPress {
+  documentTitle: string;
+  heading: string;
+  lede: string;
+  items: LiEvsPressItem[];
+}
+
+export interface LiEvsMediaItem {
+  kind: "speaking" | "audio" | "video";
+  title: string;
+  href: string;
+  date?: string;
+  credit?: string;
+}
+
+export interface LiEvsMedia {
+  documentTitle: string;
+  heading: string;
+  lede: string;
+  items: LiEvsMediaItem[];
 }
 
 export interface ResearchHandle {

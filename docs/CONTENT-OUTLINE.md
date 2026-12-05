@@ -90,14 +90,19 @@ The live site splits this into three pieces. Do not put the copy back into a com
 - Display as a clean dashboard / progress timeline (not a plain list)
 - Show both completed certifications and the current roadmap
 
-## 5. Long Island EVs (dedicated section or sub-page)
+## 5. Long Island EVs (microsite under `/li-evs/`)
 
-- Mission & community impact
-- Social presence (X, Instagram, YouTube, Linktree)
-- Press / speaking appearances (“In the News”)
-  - Farmingdale State College EV Symposium speaker
-  - Newsday mentions, Drive Electric Long Island volunteer work, etc.
-- Link out to the separate LongIslandEVs presence
+Nested Astro microsite with its own layout/theme (Approach B: `<< Back to portfolio` in the LI-EVs navbar; no portfolio drawer).
+
+| Route | Content |
+| --- | --- |
+| `/li-evs/` | Landing — brand, headline, lede, CTAs |
+| `/li-evs/about/` | Mission + Drive Electric Long Island alignment |
+| `/li-evs/connect/` | Socials (X, Instagram, YouTube, Linktree) |
+| `/li-evs/news/` | Written press |
+| `/li-evs/media/` | Speaking / audio / video appearances |
+
+Copy lives in `src/data/li-evs/*.yml`. GitHub source credit is in the microsite footer.
 
 ## 6. Research & Bug Bounty
 

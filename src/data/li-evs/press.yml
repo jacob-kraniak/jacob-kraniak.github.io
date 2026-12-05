@@ -1,0 +1,12 @@
+# Written press / coverage. Keep DELI date placeholder on About, not here.
+
+documentTitle: "In the news · Long Island EVs"
+heading: In the news
+lede: Coverage and mentions of Long Island EVs and related EV work on Long Island.
+items:
+  - outlet: Newsday
+    title: "Driverless cars, mandatory alcohol detectors: Can technology save Long Island from its dangerous roads?"
+    href: https://www.newsday.com/long-island/transportation/dangerous-roads-technology-solutions-j4zldvw9
+  - outlet: Long Island Advocate
+    title: Electric vehicles make their mark on Long Island
+    href: https://longislandadvocate.com/electric-vehicles-make-their-mark-on-long-island/

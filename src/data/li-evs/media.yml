@@ -1,0 +1,23 @@
+# Appearances — speaking, audio, video. Kind is speaking | audio | video.
+
+documentTitle: "Media · Long Island EVs"
+heading: Media
+lede: Talks, sessions, and interviews from Long Island EVs and Drive Electric Long Island.
+items:
+  - kind: speaking
+    title: Farmingdale State College EV Symposium — EV 101 breakout sessions
+    href: https://www.farmingdale.edu/resc/ev_symposium_2023_speakers_page.shtml
+    credit: Listed on the 2023 speakers page
+  - kind: audio
+    title: "(LIVE) Electrify Expo - New York: Drive Electric Long Island"
+    href: https://open.spotify.com/episode/3HBKSv9lUSF3Q4vp5lKkYR
+    date: "2022-09-09"
+    credit: Spotify
+  - kind: video
+    title: EV101 Session - Farmingdale EV Symposium
+    href: https://youtu.be/Lcq2Yuh7WLM
+    credit: Drive Electric Long Island
+  - kind: video
+    title: Creator of Long Island EVs talks about electric vehicles on Long Island
+    href: https://youtu.be/mG3budkv6Kc
+    credit: YouTube

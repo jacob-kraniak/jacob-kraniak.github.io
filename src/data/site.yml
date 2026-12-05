@@ -40,7 +40,7 @@ nav:
     href: /certs
     label: certs
   - id: li-evs
-    href: /li-evs
+    href: /li-evs/
     label: li-evs
   - id: research
     href: /research
