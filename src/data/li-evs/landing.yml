@@ -1,5 +1,5 @@
-# Landing hero. Keep the first viewport lean: brand, one headline, one lede, CTAs.
-# Visual stand-in is CSS/SVG until Jacob supplies photography.
+# Landing hero. Keep the first viewport lean: brand mark, one headline, one lede, CTAs.
+# Hero photo: public/li-evs/x-banner-model3.jpg
 
 documentTitle: "Long Island EVs"
 headline: Community EV education for Long Island and Metro New York
@@ -13,4 +13,3 @@ ctas:
   - label: In the news
     href: /li-evs/news/
     primary: false
-heroNote: Temporary visual — replace with Long Island EVs photography when available.

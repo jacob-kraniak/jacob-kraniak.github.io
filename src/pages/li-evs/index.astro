@@ -1,6 +1,5 @@
 ---
 import LiEvsLayout from "../../layouts/LiEvsLayout.astro";
-import LiEvsHeroVisual from "../../components/li-evs/LiEvsHeroVisual.astro";
 import landingData from "../../data/li-evs/landing.yml";
 import siteData from "../../data/li-evs/site.yml";
 import type { LiEvsLanding, LiEvsSite } from "../../lib/types";
@@ -9,14 +8,31 @@ const landing = landingData as unknown as LiEvsLanding;
 const site = siteData as unknown as LiEvsSite;
 ---
 
-<LiEvsLayout title={landing.documentTitle} description={site.description}>
+<LiEvsLayout title={landing.documentTitle} description={site.description} image={site.ogImage}>
   <section class="lievs-hero">
     <div class="lievs-hero__visual">
-      <LiEvsHeroVisual />
+      <img
+        class="lievs-hero__photo"
+        src={site.heroImage}
+        alt={site.heroImageAlt}
+        width="1024"
+        height="341"
+        decoding="async"
+        fetchpriority="high"
+      />
     </div>
     <div class="lievs-hero__scrim"></div>
     <div class="lievs-hero__content">
-      <h1 class="lievs-hero__brand">{site.brand}</h1>
+      <h1 class="lievs-hero__brand">
+        <img
+          class="lievs-hero__wordmark"
+          src={site.wordmark}
+          alt={site.brand}
+          width="1251"
+          height="633"
+          decoding="async"
+        />
+      </h1>
       <p class="lievs-hero__headline">{landing.headline}</p>
       <p class="lievs-hero__lede">{landing.lede}</p>
       <div class="lievs-cta-row">
@@ -31,7 +47,6 @@ const site = siteData as unknown as LiEvsSite;
           ))
         }
       </div>
-      {landing.heroNote && <p class="lievs-hero__note">{landing.heroNote}</p>}
     </div>
   </section>
 </LiEvsLayout>

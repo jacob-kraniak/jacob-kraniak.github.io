@@ -221,6 +221,10 @@ export interface LiEvsSite {
   brand: string;
   tagline: string;
   description: string;
+  wordmark: string;
+  heroImage: string;
+  heroImageAlt: string;
+  ogImage: string;
   backLabel: string;
   backHref: string;
   nav: LiEvsNavItem[];
@@ -237,7 +241,6 @@ export interface LiEvsLanding {
   headline: string;
   lede: string;
   ctas: { label: string; href: string; primary: boolean }[];
-  heroNote?: string;
 }
 
 export interface LiEvsAbout {

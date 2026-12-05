@@ -16,7 +16,7 @@ const site = siteData as unknown as LiEvsSite;
 const {
   title = site.brand,
   description = site.description,
-  image,
+  image = site.ogImage,
   activeId,
 } = Astro.props;
 ---

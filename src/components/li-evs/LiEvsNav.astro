@@ -13,7 +13,16 @@ const { activeId } = Astro.props;
 <header class="lievs-nav">
   <div class="lievs-nav__inner">
     <a class="lievs-nav__back" href={site.backHref}>{site.backLabel}</a>
-    <a class="lievs-nav__brand" href="/li-evs/">{site.brand}</a>
+    <a class="lievs-nav__brand" href="/li-evs/" aria-label={site.brand}>
+      <img
+        class="lievs-nav__wordmark"
+        src={site.wordmark}
+        alt=""
+        width="1251"
+        height="633"
+        decoding="async"
+      />
+    </a>
     <button
       type="button"
       class="lievs-nav__toggle"
