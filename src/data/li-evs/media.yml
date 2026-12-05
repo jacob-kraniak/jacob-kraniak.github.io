@@ -1,0 +1,37 @@
+# Public appearances first. External press is labeled coverage — not LI-EVs authorship.
+# Social posts live on Connect / the accounts themselves.
+
+documentTitle: "Appearances · Long Island EVs"
+heading: Appearances
+lede: >-
+  Speaking, interviews, podcasts, and video from Long Island EVs work and related
+  community events.
+items:
+  - kind: speaking
+    title: Farmingdale State College EV Symposium — EV 101 breakout sessions
+    href: https://www.farmingdale.edu/resc/ev_symposium_2023_speakers_page.shtml
+    credit: Listed on the 2023 speakers page
+  - kind: audio
+    title: "(LIVE) Electrify Expo - New York: Drive Electric Long Island"
+    href: https://open.spotify.com/episode/3HBKSv9lUSF3Q4vp5lKkYR
+    date: "2022-09-09"
+    credit: Spotify
+  - kind: video
+    title: EV101 Session - Farmingdale EV Symposium
+    href: https://youtu.be/Lcq2Yuh7WLM
+    credit: Drive Electric Long Island
+  - kind: video
+    title: Creator of Long Island EVs talks about electric vehicles on Long Island
+    href: https://youtu.be/mG3budkv6Kc
+    credit: YouTube
+coverageHeading: Press coverage
+coverageLede: >-
+  Mentions in outside outlets. These are not Long Island EVs articles — credit
+  belongs to the publishers below.
+coverage:
+  - outlet: Newsday
+    title: "Driverless cars, mandatory alcohol detectors: Can technology save Long Island from its dangerous roads?"
+    href: https://www.newsday.com/long-island/transportation/dangerous-roads-technology-solutions-j4zldvw9
+  - outlet: Long Island Advocate
+    title: Electric vehicles make their mark on Long Island
+    href: https://longislandadvocate.com/electric-vehicles-make-their-mark-on-long-island/

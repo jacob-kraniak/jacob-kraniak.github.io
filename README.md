@@ -20,7 +20,7 @@ On GitHub, press `.` to open github.dev, edit the file, and commit to `main`. Th
 | Other repos (`/projects`) | `src/data/repos.yml` |
 | Certifications page intro and roadmap notes | `src/data/certs.yml` |
 | Certification rows, Credly links, what's next | `src/data/certs.json` |
-| Long Island EVs | `src/data/li-evs.yml` |
+| Long Island EVs microsite | `src/data/li-evs/*.yml` (routes under `/li-evs/`) |
 | Research and bug bounty | `src/data/research.yml` |
 | Open source | `src/data/oss.yml` |
 | CV | `src/data/cv.yml` |
@@ -29,7 +29,7 @@ On GitHub, press `.` to open github.dev, edit the file, and commit to `main`. Th
 
 Lines that contain `[PLACEHOLDER` are still waiting on copy. They show up amber. Replace the whole placeholder, brackets included. In YAML, quote any value that starts with `[` or contains a colon.
 
-On the Long Island EVs page, write a link as `[label](https://example.com)`.
+Long Island EVs is a nested microsite at `/li-evs/` with its own layout. Edit copy in `src/data/li-evs/`. Appearances (speaking / podcast / video) and clearly labeled external press coverage live in `media.yml`. Social accounts are on Connect. Placeholder text still uses `[PLACEHOLDER …]`.
 
 `docs/CONTENT-OUTLINE.md` is an internal outline. It is not rendered on the site.
 
