@@ -132,6 +132,7 @@ export interface InitiativePage {
 }
 
 export interface Referral {
+  id: string;
   name: string;
   url: string | null;
   category: string;
@@ -143,6 +144,7 @@ export interface ReferralsPage {
   documentTitle: string;
   prompt: string;
   heading: string;
+  lede: string;
   disclosure: string;
   empty: string;
   items: Referral[];

@@ -6,28 +6,68 @@ import { isPlaceholder } from "../lib/richText";
 
 const page = pageData as unknown as ReferralsPage;
 const links = page.items.filter((item) => item.active === true && typeof item.url === "string" && item.url.length > 0);
+
+/** Simple monograms that fit the terminal UI (not official brand logos). */
+const marks: Record<string, string> = {
+  proton: "P",
+  grok: "G",
+  "tesla-fsd": "T",
+};
 ---
 
 <BaseLayout title={page.documentTitle} sideBarActiveItemID="referrals">
   <div class="font-mono text-xs text-primary">{page.prompt}</div>
   <h1 class="text-2xl font-bold mt-1 mb-3">{page.heading}</h1>
-  <p class="text-sm mute mb-6 max-w-2xl">{page.disclosure}</p>
+  <p class="text-sm leading-relaxed mb-2 max-w-2xl">{page.lede}</p>
+  <p class="text-xs mute mb-6 max-w-2xl">{page.disclosure}</p>
 
   {
     links.length === 0 ? (
       <p class="text-sm mute">{page.empty}</p>
     ) : (
-      <ul class="rounded-box border line bg-base-200 max-w-2xl">
-        {links.map((item) => (
-          <li class="px-4 py-3 border-b line last:border-b-0">
-            <div class="flex items-baseline justify-between gap-3">
-              <a class="font-mono text-sm link link-secondary" href={item.url} rel="sponsored noopener">{item.name}</a>
-              <span class="font-mono text-xs mute">{item.category}</span>
-            </div>
-            <p class:list={["text-sm mt-1 leading-snug", isPlaceholder(item.note) ? "ph" : "mute"]}>{item.note}</p>
-          </li>
-        ))}
-      </ul>
+      <>
+        <div class="h-sec">jump</div>
+        <nav class="flex flex-wrap gap-3 mb-8" aria-label="Referral jump links">
+          {links.map((item) => (
+            <a
+              href={`#${item.id}`}
+              class="group flex flex-col items-center gap-1.5 w-[4.5rem] no-underline hover:no-underline"
+            >
+              <span class="flex h-12 w-12 items-center justify-center rounded-box border line bg-base-200 font-mono text-lg text-primary transition group-hover:border-primary/60 group-hover:text-base-content">
+                {marks[item.id] ?? item.name.slice(0, 1)}
+              </span>
+              <span class="font-mono text-[11px] mute group-hover:text-base-content text-center leading-tight">
+                {item.name}
+              </span>
+            </a>
+          ))}
+        </nav>
+
+        <div class="h-sec">offers</div>
+        <ul class="rounded-box border line bg-base-200 max-w-2xl">
+          {links.map((item) => (
+            <li id={item.id} class="px-4 py-3 border-b line last:border-b-0 scroll-mt-6">
+              <div class="flex items-start gap-3">
+                <span
+                  class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-box border line bg-base-100 font-mono text-sm text-primary"
+                  aria-hidden="true"
+                >
+                  {marks[item.id] ?? item.name.slice(0, 1)}
+                </span>
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-baseline justify-between gap-3">
+                    <a class="font-mono text-sm link link-secondary" href={item.url} rel="sponsored noopener">
+                      {item.name}
+                    </a>
+                    <span class="font-mono text-xs mute">{item.category}</span>
+                  </div>
+                  <p class:list={["text-sm mt-1 leading-snug", isPlaceholder(item.note) ? "ph" : "mute"]}>{item.note}</p>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </>
     )
   }
 </BaseLayout>

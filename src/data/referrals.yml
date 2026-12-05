@@ -1,26 +1,37 @@
 # Referral links. Only entries with active: true and a url are rendered.
-# Edit the note before you publish a real reason. Quote any value that starts with [.
+# Notes describe the referral offer only. Page-level lede covers why the list exists.
 
 documentTitle: "referrals · Jacob Kraniak"
 prompt: "$ cat referrals.yml"
 heading: Referrals
+lede: >-
+  Tools and products I depend on every day. Jump to an offer below, or skim the
+  list. If you sign up through a link, I may get a credit or reward. No sponsorships.
 disclosure: >-
-  Referral links for things I use. If you sign up through one, I may get a credit
-  or reward. No sponsorships.
+  Referral offers change. Confirm the current deal on the destination page before
+  you subscribe.
 empty: No active links right now.
 items:
-  - name: Proton
+  - id: proton
+    name: Proton
     url: https://pr.tn/ref/HYTT6ZKY
     category: privacy
-    note: "[PLACEHOLDER — privacy-focused mail/VPN. Edit this.]"
+    note: >-
+      New signups get a 2-week Mail Plus trial (no card). Subscribe to an eligible
+      paid plan and we each get $20 in Proton credit.
     active: true
-  - name: Grok
+  - id: grok
+    name: Grok
     url: https://grok.com/refer/bot?code=WG3XSF8HCXKD
     category: tools
-    note: "[PLACEHOLDER — why you use it. Edit this.]"
+    note: >-
+      New users get 2 weeks of Grok Premium free (card required to start the trial).
     active: true
-  - name: Tesla FSD
+  - id: tesla-fsd
+    name: Tesla FSD
     url: https://www.tesla.com/referral/jacob18581
     category: auto
-    note: "[PLACEHOLDER — edit this only if you resubscribe.]"
+    note: >-
+      Eligible Tesla owners get a 1-month FSD (Supervised) trial. Subscribe during
+      the trial and I get a free month too.
     active: true
