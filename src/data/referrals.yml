@@ -1,6 +1,8 @@
 # Referral links. Only entries with active: true and a url are rendered.
 # Notes describe the referral offer only. Page-level lede covers why the list exists.
-# icon paths are brand favicons/logos under public/referrals/.
+# icon paths are official brand SVG marks under public/referrals/ (CSS-scaled).
+# Sources: Proton badge SVG from proton.me CDN; Grok Bot mark from x.ai/bot geometry;
+# Tesla wordmark path via Simple Icons; HiHello mark cropped from hihello.com brand SVG.
 
 documentTitle: "referrals · Jacob Kraniak"
 prompt: "$ cat referrals.yml"
@@ -17,7 +19,7 @@ items:
     name: Proton
     url: https://pr.tn/ref/HYTT6ZKY
     category: privacy
-    icon: /referrals/proton.png
+    icon: /referrals/proton.svg
     note: >-
       New signups get a 2-week Mail Plus trial (no card). Subscribe to an eligible
       paid plan and we each get $20 in Proton credit.
@@ -26,7 +28,7 @@ items:
     name: Grok Bot Subscription
     url: https://grok.com/refer/bot?code=WG3XSF8HCXKD
     category: tools
-    icon: /referrals/grok-bot.png
+    icon: /referrals/grok-bot.svg
     note: >-
       Gift Grok Bot to a friend: their first 2 weeks are on us. After their first
       payment, I earn a free usage reset 7 days later.
@@ -35,7 +37,7 @@ items:
     name: Tesla FSD
     url: https://www.tesla.com/referral/jacob18581
     category: auto
-    icon: /referrals/tesla.png
+    icon: /referrals/tesla.svg
     note: >-
       Eligible Tesla owners get a 1-month FSD (Supervised) trial. Subscribe during
       the trial and I get a free month too.
@@ -44,7 +46,7 @@ items:
     name: HiHello
     url: https://hihello.com/ref?via=np1jmy
     category: networking
-    icon: /referrals/hihello.png
+    icon: /referrals/hihello.svg
     note: >-
       Digital business cards and email signatures. New signups get a 14-day free
       trial, then $10–$50 off the first annual Professional or Business plan.

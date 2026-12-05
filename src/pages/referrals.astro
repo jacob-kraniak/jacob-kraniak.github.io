@@ -22,29 +22,29 @@ const links = page.items.filter((item) => item.active === true && typeof item.ur
         <div class="h-sec">offers</div>
         <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 max-w-4xl list-none p-0 m-0">
           {links.map((item) => (
-            <li id={item.id}>
+            <li id={item.id} class="min-w-0">
               <a
                 href={item.url}
                 rel="sponsored noopener"
-                class="group flex h-full flex-col gap-3 rounded-box border line bg-base-200 p-4 cursor-pointer transition hover:border-primary hover:bg-base-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                class="group flex h-full min-w-0 flex-col gap-3 overflow-hidden rounded-box border line bg-base-200 p-4 cursor-pointer transition hover:border-primary hover:bg-base-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
-                <div class="flex items-start gap-4">
+                <div class="flex min-w-0 items-start gap-3 sm:gap-4">
                   <img
                     src={item.icon}
                     alt=""
                     width="128"
                     height="128"
-                    class="h-32 w-32 shrink-0 rounded-box border line bg-base-100 object-contain p-2"
+                    class="referral-icon shrink-0 rounded-box border line bg-base-100 object-contain p-1.5"
                     loading="lazy"
                   />
-                  <div class="min-w-0 flex-1 flex flex-col gap-2">
-                    <div class="flex items-baseline justify-between gap-2">
-                      <span class="font-mono text-sm text-secondary group-hover:text-primary transition-colors">
-                        {item.name}
-                      </span>
-                      <span class="font-mono text-[11px] mute shrink-0">{item.category}</span>
-                    </div>
-                    <p class:list={["text-sm leading-snug", isPlaceholder(item.note) ? "ph" : "mute"]}>{item.note}</p>
+                  <div class="flex min-w-0 flex-1 flex-col gap-1.5 overflow-hidden">
+                    <span class="font-mono text-sm text-secondary break-words group-hover:text-primary transition-colors">
+                      {item.name}
+                    </span>
+                    <span class="font-mono text-[11px] mute">{item.category}</span>
+                    <p class:list={["text-sm leading-snug break-words", isPlaceholder(item.note) ? "ph" : "mute"]}>
+                      {item.note}
+                    </p>
                   </div>
                 </div>
               </a>
@@ -55,3 +55,17 @@ const links = page.items.filter((item) => item.active === true && typeof item.ur
     )
   }
 </BaseLayout>
+
+<style>
+  .referral-icon {
+    width: clamp(3.25rem, 22vw, 8rem);
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  @media (min-width: 640px) {
+    .referral-icon {
+      width: clamp(4rem, 28%, 8rem);
+    }
+  }
+</style>

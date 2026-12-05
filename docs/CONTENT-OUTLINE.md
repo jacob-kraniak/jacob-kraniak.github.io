@@ -126,9 +126,9 @@ Copy lives in `src/data/li-evs/*.yml`. GitHub source credit is in the microsite 
 
 ## 9. Referrals
 
-- Offer grid at `/referrals`: page lede (everyday-use framing), then a responsive grid of offers with brand icons. Copy and the link list live in `src/data/referrals.yml`; icons live under `public/referrals/`.
+- Offer grid at `/referrals`: page lede (everyday-use framing), then a responsive grid of fully clickable offer cards with brand icons. Copy and the link list live in `src/data/referrals.yml`; official SVG marks live under `public/referrals/` and scale with the card width.
 - Only `active: true` entries with a URL are rendered. Inactive rows stay in the file.
-- Each item needs an `id` and an `icon` path. Notes describe the referral offer only; placeholders stay until the offer copy is ready.
+- Each item needs an `id` and an `icon` path (prefer SVG from the brand’s own site/CDN). Notes describe the referral offer only; placeholders stay until the offer copy is ready.
 
 ---
 

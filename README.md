@@ -79,12 +79,12 @@ Edit `src/data/referrals.yml`. Add an item:
   name: Example
   url: https://example.com/ref/code
   category: tools
-  icon: /referrals/example.png
+  icon: /referrals/example.svg
   note: One line on the referral offer (trial, credit, etc.).
   active: true
 ```
 
-Only `active: true` entries with a `url` show on `/referrals`. Set `active: false` (or leave `url` empty) to keep a link in the file without publishing it. Put brand favicon/logo PNGs under `public/referrals/` and point `icon` at them. Keep `note` focused on the offer; the page `lede` covers everyday use and the disclosure.
+Only `active: true` entries with a `url` show on `/referrals`. Set `active: false` (or leave `url` empty) to keep a link in the file without publishing it. Put official brand SVG marks under `public/referrals/` (vector so icons scale with the card) and point `icon` at them. Keep `note` focused on the offer; the page `lede` covers everyday use and the disclosure.
 
 ### Certifications (`src/data/certs.json`)
 
