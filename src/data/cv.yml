@@ -1,5 +1,6 @@
-# CV. Sourced from public LinkedIn (linkedin.com/in/jacob-kraniak). Titles, employers,
-# and dates only — no invented employers/dates, no private details, no internal work specifics.
+# CV. Sourced from Jacob’s LinkedIn profile export (Profile.pdf) +
+# linkedin.com/in/jacob-kraniak. Titles, employers, and dates only —
+# no invented employers/dates, no private details, no internal work specifics.
 # Resume PDF stays a placeholder until a real file exists under public/.
 
 documentTitle: "cv · Jacob Kraniak"
@@ -8,18 +9,18 @@ heading: CV
 blocks:
   - "experience"
   - "Senior Security Engineer, Cyber Threat Management · Kintetsu Global I.T., Inc. · Dec 2025 – present"
-  - "Systems Engineer, Security · Kintetsu World Express · Sep 2020 – Jan 2026"
+  - "Systems Engineer, Security · Kintetsu World Express · Sep 2020 – Dec 2025"
   - "Support Analyst · Kintetsu World Express · May 2019 – Sep 2020"
   - "Director of Technology · Fair Internet Coalition · Nov 2020 – Aug 2024"
   - "Freelance blogger · Long Island EVs · Sep 2020 – present"
-  - "Lead Technician · JK Tech Services · Jan 2014 – Jan 2022"
+  - "Lead Technician · JK Tech Services · 2014 – 2022"
   - "Service Support Technician I · Marcum LLP · Dec 2017 – Apr 2019"
   - "L2 Deskside Support Team Lead · CompuCom Systems Inc. · Nov 2015 – Dec 2017"
   - "Deskside Support Technician · Insight Global · May 2015 – Nov 2015"
   - "Level 1 Technician · Techworks Consulting, Inc. · Sep 2014 – Apr 2015"
   - "education"
-  - "B.S. Computer Security Technology · Farmingdale State College · 2019 – 2026"
-  - "Cisco Networking Academy — CCNA Routing and Switching · Suffolk County Community College · 2017"
-  - "CompTIA A+ / Network+ coursework · Hunter Business School · 2013 – 2014"
-  - "A.A. Visual Arts · Suffolk County Community College · 2009 – 2012"
+  - "B.S. Computer Security Technology · Farmingdale State College · Sep 2019 – Jan 2026"
+  - "Cisco Networking Academy · Suffolk County Community College · 2017"
+  - "Computer Technician Networking Specialist · Hunter Business School · 2013 – 2014"
+  - "A.A. Visual Arts · Suffolk County Community College · Sep 2009 – Sep 2012"
   - "[PLACEHOLDER — downloadable resume PDF]"
