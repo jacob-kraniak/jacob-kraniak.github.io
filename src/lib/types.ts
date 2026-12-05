@@ -266,19 +266,22 @@ export interface LiEvsSocials {
   socials: SocialHandle[];
 }
 
-export interface LiEvsPressItem {
-  outlet: string;
-  title: string;
-  href: string;
-  date?: string;
-}
+export type LiEvsAppearanceType = "Article" | "Video" | "Podcast" | "Speaking";
 
 export interface LiEvsMediaItem {
-  kind: "speaking" | "audio" | "video";
   title: string;
   href: string;
+  /** ISO date YYYY-MM-DD when known from the source; omit if unverified. */
   date?: string;
-  credit?: string;
+  type: LiEvsAppearanceType;
+  source: string;
+  publisher: string;
+  author: string;
+  thumbnail: string;
+  thumbnailAlt: string;
+  /** Defaults to cover; use contain for logos/wordmarks. */
+  thumbnailFit?: "cover" | "contain";
+  note?: string;
 }
 
 export interface LiEvsMedia {
@@ -286,9 +289,6 @@ export interface LiEvsMedia {
   heading: string;
   lede: string;
   items: LiEvsMediaItem[];
-  coverageHeading: string;
-  coverageLede: string;
-  coverage: LiEvsPressItem[];
 }
 
 export interface ResearchHandle {
