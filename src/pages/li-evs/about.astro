@@ -2,12 +2,10 @@
 import LiEvsLayout from "../../layouts/LiEvsLayout.astro";
 import aboutData from "../../data/li-evs/about.yml";
 import siteData from "../../data/li-evs/site.yml";
-import { parseRich } from "../../lib/richText";
 import type { LiEvsAbout, LiEvsSite } from "../../lib/types";
 
 const page = aboutData as unknown as LiEvsAbout;
 const site = siteData as unknown as LiEvsSite;
-const deliNote = parseRich(page.deli.note);
 ---
 
 <LiEvsLayout title={page.documentTitle} description={site.description} activeId="about">
@@ -29,23 +27,8 @@ const deliNote = parseRich(page.deli.note);
     </ul>
 
     <h2 class="lievs-h2" style="margin-top: 2rem;">{page.deliHeading}</h2>
-    <p class="lievs-mute" style="margin-bottom: 0.75rem;">
-      {
-        deliNote.map((segment) =>
-          segment.type === "link" ? (
-            <a class:list={["lievs-link", segment.placeholder && "lievs-ph"]} href={segment.href} target="_blank" rel="noopener">
-              {segment.value}
-            </a>
-          ) : segment.placeholder ? (
-            <span class="lievs-ph">{segment.value}</span>
-          ) : (
-            segment.value
-          )
-        )
-      }
-    </p>
+    <p class="lievs-mute" style="margin-bottom: 0.75rem;">{page.deli.note}</p>
     <p>
-      Organization site:{" "}
       <a class="lievs-link" href={page.deli.href} target="_blank" rel="noopener">{page.deli.label}</a>
     </p>
   </section>
