@@ -273,11 +273,41 @@ export interface OssPage {
   items: OssItem[];
 }
 
+export interface CvLineItem {
+  title: string;
+  org: string;
+  dates: string;
+}
+
+export interface CvSkill {
+  title: string;
+  body: string;
+}
+
 export interface CvPage {
   documentTitle: string;
   prompt: string;
   heading: string;
-  blocks: string[];
+  lede: string;
+  whoHeading: string;
+  who: string[];
+  whatHeading: string;
+  what: string[];
+  skillsHeading: string;
+  skillsIntro: string;
+  skills: CvSkill[];
+  experienceHeading: string;
+  experience: CvLineItem[];
+  educationHeading: string;
+  education: CvLineItem[];
+  downloadHeading: string;
+  downloadLabel: string;
+  downloadHref: string;
+  downloadNote: string;
+  downloadProfileLabel: string;
+  downloadProfileHref: string;
+  certsLinkLabel: string;
+  certsHref: string;
 }
 
 export interface ContactPage {
