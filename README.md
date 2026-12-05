@@ -29,7 +29,7 @@ On GitHub, press `.` to open github.dev, edit the file, and commit to `main`. Th
 
 Lines that contain `[PLACEHOLDER` are still waiting on copy. They show up amber. Replace the whole placeholder, brackets included. In YAML, quote any value that starts with `[` or contains a colon.
 
-Long Island EVs is a nested microsite at `/li-evs/` with its own layout. Edit copy in `src/data/li-evs/`. Press and media items are structured YAML fields (title, href, outlet/kind). Placeholder text still uses `[PLACEHOLDER …]`.
+Long Island EVs is a nested microsite at `/li-evs/` with its own layout. Edit copy in `src/data/li-evs/`. Appearances (speaking / podcast / video) and clearly labeled external press coverage live in `media.yml`. Social accounts are on Connect. Placeholder text still uses `[PLACEHOLDER …]`.
 
 `docs/CONTENT-OUTLINE.md` is an internal outline. It is not rendered on the site.
 
