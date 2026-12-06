@@ -90,19 +90,11 @@ The live site splits this into three pieces. Do not put the copy back into a com
 - Display as a clean dashboard / progress timeline (not a plain list)
 - Show both completed certifications and the current roadmap
 
-## 5. Long Island EVs (microsite under `/li-evs/`)
+## 5. Long Island EVs (external project site)
 
-Nested Astro microsite with its own layout/theme (Approach B: icon back-to-portfolio control in the LI-EVs navbar; no portfolio drawer). Portfolio sidebar label: `Long Island EVs`.
+Portfolio sidebar label: `Long Island EVs` → [jacob-kraniak.github.io/LongIslandEVs](https://jacob-kraniak.github.io/LongIslandEVs/) (separate repo `jacob-kraniak/LongIslandEVs`).
 
-| Route | Content |
-| --- | --- |
-| `/li-evs/` | Landing — brand mark, headline, lede, CTAs |
-| `/li-evs/about/` | Focus, mission; DELI as separate nonprofit Jacob volunteers with |
-| `/li-evs/connect/` | Socials (X, Instagram, YouTube, Linktree) |
-| `/li-evs/appearances/` | Public appearances + clearly labeled external press coverage |
-| `/li-evs/news/`, `/li-evs/media/` | Redirects to Appearances |
-
-Copy lives in `src/data/li-evs/*.yml`. GitHub source credit is in the microsite footer. DELI is not Long Island EVs.
+Legacy portfolio paths under `/li-evs/**` redirect to the matching project-site URLs so old links keep working. The microsite itself is no longer nested in this repo.
 
 ## 6. Research & Bug Bounty
 
