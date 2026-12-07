@@ -40,7 +40,7 @@ nav:
     href: /certs
     label: certs
   - id: li-evs
-    href: /li-evs/
+    href: https://jacob-kraniak.github.io/LongIslandEVs/
     label: Long Island EVs
   - id: research
     href: /research
