@@ -292,6 +292,14 @@ export interface CvPage {
   certsHref: string;
 }
 
+export interface ContactHiHello {
+  href: string;
+  image: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
 export interface ContactPage {
   documentTitle: string;
   prompt: string;
@@ -299,6 +307,6 @@ export interface ContactPage {
   methodsHeading: string;
   methods: string[];
   hihelloHeading: string;
-  hihello: string;
+  hihello: ContactHiHello;
   note: string;
 }

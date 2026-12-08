@@ -1,10 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import RichText from "../components/RichText.astro";
 import pageData from "../data/contact.yml";
 import type { ContactPage } from "../lib/types";
-import { isPlaceholder } from "../lib/richText";
 
 const page = pageData as unknown as ContactPage;
+const { hihello } = page;
 ---
 
 <BaseLayout title={page.documentTitle} sideBarActiveItemID="contact">
@@ -14,14 +15,28 @@ const page = pageData as unknown as ContactPage;
   <section class="pb-8">
     <div class="h-sec">{page.methodsHeading}</div>
     <div class="rounded-box border line bg-base-200 p-4 space-y-2">
-      {page.methods.map((method) => <p class:list={["text-sm", isPlaceholder(method) && "ph"]}>{method}</p>)}
+      {page.methods.map((method) => (
+        <p class="text-sm">
+          <RichText text={method} />
+        </p>
+      ))}
     </div>
   </section>
 
   <section class="pb-8">
     <div class="h-sec">{page.hihelloHeading}</div>
     <div class="rounded-box border line bg-base-200 p-4">
-      <p class:list={["text-sm", isPlaceholder(page.hihello) && "ph"]}>{page.hihello}</p>
+      <a class="inline-block max-w-full" href={hihello.href} target="_blank" rel="noopener noreferrer">
+        <img
+          class="block h-auto w-full max-w-[360px]"
+          src={hihello.image}
+          alt={hihello.alt}
+          width={hihello.width}
+          height={hihello.height}
+          loading="lazy"
+          decoding="async"
+        />
+      </a>
     </div>
   </section>
 
