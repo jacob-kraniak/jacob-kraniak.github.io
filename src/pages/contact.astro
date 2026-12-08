@@ -5,6 +5,7 @@ import pageData from "../data/contact.yml";
 import type { ContactPage } from "../lib/types";
 
 const page = pageData as unknown as ContactPage;
+const { hihello } = page;
 ---
 
 <BaseLayout title={page.documentTitle} sideBarActiveItemID="contact">
@@ -19,6 +20,23 @@ const page = pageData as unknown as ContactPage;
           <RichText text={method} />
         </p>
       ))}
+    </div>
+  </section>
+
+  <section class="pb-8">
+    <div class="h-sec">{page.hihelloHeading}</div>
+    <div class="rounded-box border line bg-base-200 p-4">
+      <a class="inline-block max-w-full" href={hihello.href} target="_blank" rel="noopener noreferrer">
+        <img
+          class="block h-auto w-full max-w-[360px]"
+          src={hihello.image}
+          alt={hihello.alt}
+          width={hihello.width}
+          height={hihello.height}
+          loading="lazy"
+          decoding="async"
+        />
+      </a>
     </div>
   </section>
 

@@ -1,6 +1,5 @@
 # Contact. Social links are the footer icons in site.yml, not a list on this page.
-# Sources: profile README (jacob-kraniak/jacob-kraniak) email + LinkedIn;
-# footer mailto in site.yml. No public HiHello card URL found (referral-only).
+# Sources: profile README email + LinkedIn; HiHello public card from email signature.
 
 documentTitle: "contact · Jacob Kraniak"
 prompt: "$ mail"
@@ -9,4 +8,11 @@ methodsHeading: preferred methods
 methods:
   - "Email — jacob.kraniak@protonmail.com"
   - "LinkedIn — [jacob-kraniak](https://linkedin.com/in/jacob-kraniak)"
+hihelloHeading: hihello
+hihello:
+  href: https://hihello.com/p/438afc87-ef85-4e08-94bc-10e0eac0bb2c
+  image: https://cdn.hihello.me/cards/438afc87-ef85-4e08-94bc-10e0eac0bb2c/AwA5PmcB9Za3JpwYpgIxAeVNW2g2/signature_square.png?generated=1796699674963
+  alt: "Jacob Kraniak's HiHello card"
+  width: 360
+  height: 174
 note: social links live in the footer icons.

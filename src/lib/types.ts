@@ -292,11 +292,21 @@ export interface CvPage {
   certsHref: string;
 }
 
+export interface ContactHiHello {
+  href: string;
+  image: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
 export interface ContactPage {
   documentTitle: string;
   prompt: string;
   heading: string;
   methodsHeading: string;
   methods: string[];
+  hihelloHeading: string;
+  hihello: ContactHiHello;
   note: string;
 }
