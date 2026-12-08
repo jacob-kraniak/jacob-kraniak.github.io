@@ -298,7 +298,5 @@ export interface ContactPage {
   heading: string;
   methodsHeading: string;
   methods: string[];
-  hihelloHeading: string;
-  hihello: string;
   note: string;
 }

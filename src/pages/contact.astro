@@ -1,8 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import RichText from "../components/RichText.astro";
 import pageData from "../data/contact.yml";
 import type { ContactPage } from "../lib/types";
-import { isPlaceholder } from "../lib/richText";
 
 const page = pageData as unknown as ContactPage;
 ---
@@ -14,14 +14,11 @@ const page = pageData as unknown as ContactPage;
   <section class="pb-8">
     <div class="h-sec">{page.methodsHeading}</div>
     <div class="rounded-box border line bg-base-200 p-4 space-y-2">
-      {page.methods.map((method) => <p class:list={["text-sm", isPlaceholder(method) && "ph"]}>{method}</p>)}
-    </div>
-  </section>
-
-  <section class="pb-8">
-    <div class="h-sec">{page.hihelloHeading}</div>
-    <div class="rounded-box border line bg-base-200 p-4">
-      <p class:list={["text-sm", isPlaceholder(page.hihello) && "ph"]}>{page.hihello}</p>
+      {page.methods.map((method) => (
+        <p class="text-sm">
+          <RichText text={method} />
+        </p>
+      ))}
     </div>
   </section>
 
